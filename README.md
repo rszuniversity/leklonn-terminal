@@ -2,16 +2,15 @@
 
 # LEKLONN Terminal
 
-**Tema *dark cyber blue* untuk Windows Terminal, Oh My Posh, dan PowerShell**
+**Tema terminal *dark cyber blue* untuk Windows dan Ubuntu**
 
 ![Proyek penggemar, tidak resmi](https://img.shields.io/badge/Proyek_penggemar-tidak_resmi-E28590?style=for-the-badge&labelColor=0B1318)
-![Windows Terminal](https://img.shields.io/badge/Windows_Terminal-0B1318?style=for-the-badge)
-![PowerShell 7 dan 5.1](https://img.shields.io/badge/PowerShell-7_%7C_5.1-5C99AD?style=for-the-badge&labelColor=0B1318)
-![Oh My Posh](https://img.shields.io/badge/Oh_My_Posh-tema-7CC1D1?style=for-the-badge&labelColor=0B1318)
+![Windows: PowerShell 7 dan 5.1](https://img.shields.io/badge/Windows-PowerShell-5C99AD?style=for-the-badge&labelColor=0B1318)
+![Ubuntu: Bash dan Ptyxis](https://img.shields.io/badge/Ubuntu-Bash_%2B_Ptyxis-7CC1D1?style=for-the-badge&labelColor=0B1318)
 
 <img src="assets/screenshot.png" alt="Windows Terminal dengan banner startup LEKLONN SYS dan prompt LEKLONN" width="860">
 
-[Prolog](#prolog) · [Fitur](#fitur) · [Pemasangan](#pemasangan) · [Perintah](#perintah-tambahan) · [Palet](#palet) · [Struktur](#struktur) · [Kredit](#kredit)
+[Prolog](#prolog) · [Fitur](#fitur) · [Windows](#pemasangan-di-windows) · [Ubuntu](#pemasangan-di-ubuntu) · [Perintah](#perintah-tambahan) · [Palet](#palet) · [Struktur](#struktur) · [Kredit](#kredit)
 
 </div>
 
@@ -33,7 +32,7 @@ Perusahaan itu tidak pernah ada. Leklonn adalah perusahaan fiktif dalam **PHANTO
 CHARGEMENT DU TERMINAL . . . .
 ```
 
-Proyek ini membayangkan terminal itu akhirnya selesai dimuat, di Windows Anda.
+Proyek ini membayangkan terminal itu akhirnya selesai dimuat, di komputer Anda.
 
 <sub>Baca ceritanya: <a href="https://rri.co.id/bandung/hiburan/2928938/phantom-terminalbabak-akhir-konser-my-chemical-romance-di-jakarta">RRI Bandung</a> · <a href="https://rri.co.id/hiburan/2917828/ada-cerita-tersembunyi-di-konser-mcr-jakarta-inilah-petunjuknya">RRI Jakarta</a></sub>
 
@@ -45,11 +44,18 @@ Proyek ini membayangkan terminal itu akhirnya selesai dimuat, di Windows Anda.
 
 - **Prompt informatif**: path, branch dan status git, kode error, versi Python/Node/Go, durasi perintah (di atas 500 ms), dan jam.
 - **Banner startup**: logo bergradasi dengan animasi `CHARGEMENT DU TERMINAL . . . .`. Ketik `banner` untuk menampilkannya lagi.
-- **Tema menyeluruh**: color scheme, tab, dan jendela Windows Terminal memakai palet yang sama.
-- **Efek CRT scanline**: nyalakan atau matikan dengan `Alt+Shift+R`.
-- **Command line berwarna**: warna sintaks PSReadLine yang senada, plus saran perintah dari riwayat.
+- **Palet seragam**: warna terminal, tab, dan prompt memakai palet yang sama.
 
-## Pemasangan
+| | Windows | Ubuntu |
+| --- | --- | --- |
+| Terminal | Windows Terminal | Ptyxis (bawaan Ubuntu 26.04) |
+| Shell | PowerShell 7 dan 5.1 | Bash |
+| Prompt dan banner | Ya | Ya |
+| Saran dari riwayat | Otomatis, terima dengan `→` | Ketik awalan, lalu tekan `↑` |
+| Warna sintaks saat mengetik | Ya | Tidak |
+| Efek CRT scanline | Ya, `Alt+Shift+R` | Tidak |
+
+## Pemasangan di Windows
 
 **1. Pasang prasyarat**
 
@@ -101,22 +107,73 @@ Hapus file yang terpasang, lalu ganti nama file `.bak_<tanggal>` ke nama aslinya
 
 </details>
 
+## Pemasangan di Ubuntu
+
+Dibuat untuk Ubuntu 26.04 dengan Bash dan Ptyxis.
+
+**1. Pasang prasyarat**
+
+```bash
+sudo apt install git curl unzip fontconfig zoxide
+curl -s https://ohmyposh.dev/install.sh | bash -s
+export PATH="$HOME/.local/bin:$HOME/bin:$PATH"
+oh-my-posh font install CascadiaCode
+```
+
+**2. Pasang LEKLONN**
+
+```bash
+git clone https://github.com/rszuniversity/leklonn-terminal.git
+cd leklonn-terminal
+./ubuntu/install.sh
+```
+
+**3. Buka jendela terminal baru**
+
+> [!NOTE]
+> Installer hanya **menambahkan satu blok** di akhir `~/.bashrc` (file lama dicadangkan sebagai `.bashrc.bak_<tanggal>`). Di profil bawaan Ptyxis, yang diubah adalah palet, transparansi, font, dan lebar jendela.
+
+<details>
+<summary><b>Menghapus LEKLONN</b></summary>
+<br>
+
+```bash
+./ubuntu/install.sh --uninstall
+```
+
+Perintah ini menghapus blok di `~/.bashrc` dan mengembalikan setelan Ptyxis sebelumnya.
+
+</details>
+
+<details>
+<summary><b>Kendala umum</b></summary>
+<br>
+
+| Gejala | Solusi |
+| --- | --- |
+| Logo tampil versi kecil | Lebarkan jendela sampai minimal 91 kolom, lalu ketik `banner` |
+| Ikon tampil sebagai kotak | Pasang fontnya (langkah 1), jalankan installer lagi, lalu buka jendela baru |
+| Muncul "Profil Ptyxis belum ada" | Buka Ptyxis sekali, lalu jalankan installer lagi |
+| Tidak ingin banner setiap kali membuka terminal | Tambahkan `export LEKLONN_NO_BANNER=1` di `~/.bashrc`, sebelum blok `leklonn` |
+
+</details>
+
 ## Perintah tambahan
 
-Tersedia di PowerShell 7, kecuali `banner` yang juga ada di Windows PowerShell 5.1.
+| Perintah | Fungsi | Windows | Ubuntu |
+| --- | --- | :---: | :---: |
+| `banner` | Menampilkan banner LEKLONN | ✓ | ✓ |
+| `mkcd <dir>` | Membuat folder lalu masuk ke dalamnya | ✓ | ✓ |
+| `..` / `...` | Naik satu / dua folder | ✓ | ✓ |
+| `ports` | Port TCP yang sedang listen | ✓ | ✓ |
+| `myip` | IP publik (lewat api.ipify.org) | ✓ | ✓ |
+| `reload` | Memuat ulang profil | ✓ | ✓ |
+| `ll` | Daftar file, termasuk yang tersembunyi | ✓ | bawaan |
+| `which <cmd>` | Lokasi sebuah perintah | ✓ | bawaan |
+| `grep <pola>` | Menyaring teks dari pipeline | ✓ | bawaan |
+| `touch <file>` | Membuat file kosong. Di Windows, **menimpa** file yang sudah ada | ✓ | bawaan |
 
-| Perintah | Fungsi |
-| --- | --- |
-| `banner` | Menampilkan banner LEKLONN |
-| `ll` | Daftar file, termasuk yang tersembunyi |
-| `mkcd <dir>` | Membuat folder lalu masuk ke dalamnya |
-| `..` / `...` | Naik satu / dua folder |
-| `touch <file>` | Membuat file kosong (**menimpa** file yang sudah ada) |
-| `which <cmd>` | Lokasi sebuah perintah |
-| `grep <pola>` | Menyaring teks dari pipeline |
-| `ports` | Port TCP yang sedang listen |
-| `myip` | IP publik (lewat api.ipify.org) |
-| `reload` | Memuat ulang profil |
+<sub>Di Windows, perintah ini tersedia di PowerShell 7. PowerShell 5.1 hanya memiliki `banner`.</sub>
 
 ## Palet
 
@@ -126,15 +183,20 @@ Tersedia di PowerShell 7, kecuali `banner` yang juga ada di Windows PowerShell 5
 
 ```text
 leklonn-terminal
-├── install.ps1                          Installer dan backup otomatis
+├── install.ps1                          Installer Windows
 ├── oh-my-posh
-│   └── leklonn.omp.json                 Tema prompt
+│   └── leklonn.omp.json                 Tema prompt (Windows dan Ubuntu)
 ├── powershell
 │   ├── leklonn_banner.ps1               Banner startup
 │   ├── PowerShell7_profile.ps1          Profil PowerShell 7
 │   └── WindowsPowerShell_profile.ps1    Profil Windows PowerShell 5.1
 ├── windows-terminal
 │   └── settings.json                    Color scheme, tema, dan shortcut
+├── ubuntu
+│   ├── install.sh                       Installer dan uninstaller Ubuntu
+│   ├── leklonn.sh                       Setelan Bash
+│   ├── leklonn_banner.sh                Banner startup
+│   └── leklonn.palette                  Palet warna Ptyxis
 └── assets                               Gambar untuk README
 ```
 
