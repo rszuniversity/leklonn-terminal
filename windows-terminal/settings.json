@@ -1,0 +1,191 @@
+{
+    "$help": "https://aka.ms/terminal-documentation",
+    "$schema": "https://aka.ms/terminal-profiles-schema",
+    "actions":
+    [
+        {
+            "command":
+            {
+                "action": "copy",
+                "singleLine": false
+            },
+            "id": "User.copy.644BA8F2"
+        },
+        {
+            "command": "paste",
+            "id": "User.paste"
+        },
+        {
+            "command": "find",
+            "id": "User.find"
+        },
+        {
+            "command":
+            {
+                "action": "splitPane",
+                "split": "auto",
+                "splitMode": "duplicate"
+            },
+            "id": "User.splitPane.A6751878"
+        },
+        {
+            "command": "toggleShaderEffects",
+            "id": "User.toggleShaderEffects"
+        }
+    ],
+    "copyFormatting": "none",
+    "copyOnSelect": true,
+    "defaultProfile": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+    "keybindings":
+    [
+        {
+            "id": "User.copy.644BA8F2",
+            "keys": "ctrl+c"
+        },
+        {
+            "id": "User.find",
+            "keys": "ctrl+shift+f"
+        },
+        {
+            "id": "User.paste",
+            "keys": "ctrl+v"
+        },
+        {
+            "id": "User.toggleShaderEffects",
+            "keys": "alt+shift+r"
+        },
+        {
+            "id": "User.splitPane.A6751878",
+            "keys": "alt+shift+d"
+        }
+    ],
+    "newTabMenu":
+    [
+        {
+            "type": "remainingProfiles"
+        }
+    ],
+    "profiles":
+    {
+        "defaults":
+        {
+            "colorScheme": "LEKLONN",
+            "cursorShape": "filledBox",
+            "experimental.retroTerminalEffect": false,
+            "font":
+            {
+                "face": "CaskaydiaCove NF",
+                "size": 11
+            },
+            "intenseTextStyle": "all",
+            "opacity": 84,
+            "padding": "14, 14, 14, 14",
+            "useAcrylic": true
+        },
+        "list":
+        [
+            {
+                "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+                "experimental.retroTerminalEffect": true,
+                "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+                "hidden": false,
+                "name": "Windows PowerShell",
+                "opacity": 95
+            },
+            {
+                "commandline": "%SystemRoot%\\System32\\cmd.exe",
+                "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+                "hidden": false,
+                "name": "Command Prompt"
+            },
+            {
+                "guid": "{b453ae62-4e3d-5e58-b989-0a998ec441b8}",
+                "hidden": false,
+                "name": "Azure Cloud Shell",
+                "source": "Windows.Terminal.Azure"
+            },
+            {
+                "guid": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+                "hidden": false,
+                "name": "PowerShell",
+                "source": "Windows.Terminal.PowershellCore"
+            }
+        ]
+    },
+    "schemes":
+    [
+        {
+            "background": "#0B1318",
+            "black": "#0F1A22",
+            "blue": "#5C99AD",
+            "brightBlack": "#4E7382",
+            "brightBlue": "#7CC1D1",
+            "brightCyan": "#B6E6F2",
+            "brightGreen": "#8AD6CE",
+            "brightPurple": "#9FBCE0",
+            "brightRed": "#E28590",
+            "brightWhite": "#EBF9FC",
+            "brightYellow": "#DCE0C0",
+            "cursorColor": "#7CC1D1",
+            "cyan": "#7CC1D1",
+            "foreground": "#D8EEF3",
+            "green": "#68B8B2",
+            "name": "LEKLONN",
+            "purple": "#7B9CC4",
+            "red": "#C96A76",
+            "selectionBackground": "#1D3744",
+            "white": "#B0D0E0",
+            "yellow": "#C4C8A8"
+        },
+        {
+            "background": "#F7F5EE",
+            "black": "#111411",
+            "blue": "#1D5FBF",
+            "brightBlack": "#6F7468",
+            "brightBlue": "#3A7BE0",
+            "brightCyan": "#2A9BAD",
+            "brightGreen": "#2FA653",
+            "brightPurple": "#9468C8",
+            "brightRed": "#E04545",
+            "brightWhite": "#FFFFFF",
+            "brightYellow": "#E09418",
+            "cursorColor": "#1D5FBF",
+            "cyan": "#17808F",
+            "foreground": "#111411",
+            "green": "#1F8A3B",
+            "name": "Terminal Paper",
+            "purple": "#7A4FB0",
+            "red": "#C62828",
+            "selectionBackground": "#CFE0FA",
+            "white": "#D9D5C8",
+            "yellow": "#C97A00"
+        }
+    ],
+    "theme": "LEKLONN",
+    "themes":
+    [
+        {
+            "name": "LEKLONN",
+            "tab":
+            {
+                "background": "#0B1318FF",
+                "iconStyle": "default",
+                "showCloseButton": "always",
+                "unfocusedBackground": "#070C10FF"
+            },
+            "tabRow":
+            {
+                "background": "#070C10FF",
+                "unfocusedBackground": "#05090CFF"
+            },
+            "window":
+            {
+                "applicationTheme": "dark",
+                "experimental.rainbowFrame": false,
+                "frame": null,
+                "unfocusedFrame": null,
+                "useMica": false
+            }
+        }
+    ]
+}
