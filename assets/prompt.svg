@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 110" role="img" aria-label="Ilustrasi prompt LEKLONN di dalam repo git">
+  <rect x="1" y="1" width="958" height="108" rx="10" fill="#0B1318" stroke="#3D606E"/>
+  <g font-family="Cascadia Code, Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="17">
+    <text x="24" y="48" xml:space="preserve"><tspan fill="#3D606E">┌─</tspan><tspan fill="#7CC1D1">[ ◈ LEKLONN ]</tspan><tspan fill="#3D606E">─</tspan><tspan fill="#E3F8FB">[ <tspan font-weight="bold">~\project</tspan> ]</tspan><tspan fill="#3D606E">─</tspan><tspan fill="#E28590">[ main ● ]</tspan><tspan fill="#3D606E">─</tspan><tspan fill="#E28590">[ ERR:1 ]</tspan></text>
+    <text x="936" y="48" text-anchor="end" xml:space="preserve"><tspan fill="#C0E0F0">[ 3.13.1 ]</tspan><tspan fill="#3D606E"> ── </tspan><tspan fill="#A0C0D0">1.2s </tspan><tspan fill="#3D606E">[</tspan><tspan fill="#5C99AD"> 15:04 </tspan><tspan fill="#3D606E">]</tspan></text>
+    <text x="24" y="76" xml:space="preserve"><tspan fill="#3D606E">└─</tspan><tspan fill="#E28590">▸▸</tspan></text>
+    <rect x="76" y="61" width="10" height="20" fill="#7CC1D1"/>
+  </g>
+</svg>

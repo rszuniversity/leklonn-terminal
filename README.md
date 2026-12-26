@@ -1,88 +1,116 @@
+<div align="center">
+
 # LEKLONN Terminal
 
-Template tampilan **Windows Terminal**, **Oh My Posh**, dan **PowerShell** bertema *dark cyber blue*: prompt dua baris, banner startup `LEKLONN SYS`, dan palet warna biru es yang seragam.
+**Tema *dark cyber blue* untuk Windows Terminal, Oh My Posh, dan PowerShell**
 
-```text
-┌─[ ◈ LEKLONN ]─[  ~\project ]─[ main ● ]                    [ 15:04 ]
-└─
-```
+![Windows Terminal](https://img.shields.io/badge/Windows_Terminal-0B1318?style=for-the-badge)
+![PowerShell 7 dan 5.1](https://img.shields.io/badge/PowerShell-7_%7C_5.1-5C99AD?style=for-the-badge&labelColor=0B1318)
+![Oh My Posh](https://img.shields.io/badge/Oh_My_Posh-tema-7CC1D1?style=for-the-badge&labelColor=0B1318)
 
-*(Ilustrasi. Tampilan asli memakai ikon Nerd Font dan warna.)*
+<img src="assets/screenshot.png" alt="Windows Terminal dengan banner startup LEKLONN SYS dan prompt LEKLONN" width="860">
+
+[Fitur](#fitur) · [Pemasangan](#pemasangan) · [Perintah](#perintah-tambahan) · [Palet](#palet) · [Struktur](#struktur)
+
+</div>
 
 ## Fitur
 
-- **Prompt**: path, branch dan status git, kode error, versi Python/Node/Go, durasi perintah (di atas 500 ms), dan jam.
+<img src="assets/prompt.svg" alt="Ilustrasi prompt LEKLONN: path, status git, kode error, versi Python, durasi perintah, dan jam" width="100%">
+
+<sub>Ilustrasi prompt di dalam repo git. Tampilan aslinya juga memakai ikon Nerd Font.</sub>
+
+- **Prompt informatif**: path, branch dan status git, kode error, versi Python/Node/Go, durasi perintah (di atas 500 ms), dan jam.
 - **Banner startup**: logo bergradasi dengan animasi `CHARGEMENT DU TERMINAL . . . .`. Ketik `banner` untuk menampilkannya lagi.
-- **Color scheme `LEKLONN`** untuk Windows Terminal, lengkap dengan tema tab dan jendela gelap.
-- **Efek CRT scanline**, dinyalakan atau dimatikan dengan `Alt+Shift+R`.
-- **Warna sintaks PSReadLine** yang senada, plus saran perintah dari riwayat.
-
-## Prasyarat
-
-| Kebutuhan | Cara pasang |
-| --- | --- |
-| Windows Terminal | Microsoft Store |
-| PowerShell 7 | `winget install Microsoft.PowerShell` |
-| Oh My Posh | `winget install JanDeDobbeleer.OhMyPosh` |
-| zoxide | `winget install ajeetdsouza.zoxide` |
-| Terminal-Icons | `Install-Module Terminal-Icons -Scope CurrentUser` |
-| Font CaskaydiaCove NF | `oh-my-posh font install CascadiaCode` |
-
-zoxide dan Terminal-Icons dipanggil oleh profil PowerShell 7. Tanpa keduanya, muncul pesan error saat terminal dibuka.
+- **Tema menyeluruh**: color scheme, tab, dan jendela Windows Terminal memakai palet yang sama.
+- **Efek CRT scanline**: nyalakan atau matikan dengan `Alt+Shift+R`.
+- **Command line berwarna**: warna sintaks PSReadLine yang senada, plus saran perintah dari riwayat.
 
 ## Pemasangan
 
+**1. Pasang prasyarat**
+
+Windows Terminal tersedia di Microsoft Store. Sisanya lewat PowerShell:
+
+```powershell
+winget install Microsoft.PowerShell
+winget install JanDeDobbeleer.OhMyPosh
+winget install ajeetdsouza.zoxide
+```
+
+Buka terminal baru dengan **PowerShell 7**, lalu:
+
+```powershell
+Install-Module Terminal-Icons -Scope CurrentUser
+oh-my-posh font install CascadiaCode
+```
+
+**2. Pasang LEKLONN**
+
 > [!WARNING]
-> Installer **mengganti seluruh** profil PowerShell dan `settings.json` Windows Terminal, bukan menggabungkannya. Kedua profil PowerShell dan `settings.json` yang lama dicadangkan di folder yang sama dengan akhiran `.bak_<tanggal>`.
+> Installer **mengganti seluruh** profil PowerShell dan `settings.json` Windows Terminal, bukan menggabungkannya. File lama dicadangkan di folder yang sama dengan akhiran `.bak_<tanggal>`.
 
-1. Unduh atau clone repo ini, lalu buka PowerShell di foldernya.
-2. Jalankan:
+```powershell
+git clone https://github.com/rszuniversity/leklonn-terminal.git
+cd leklonn-terminal
+powershell -ExecutionPolicy Bypass -File .\install.ps1
+```
 
-   ```powershell
-   powershell -ExecutionPolicy Bypass -File .\install.ps1
-   ```
+**3. Buka ulang Windows Terminal**
 
-3. Buka ulang Windows Terminal.
-
-Kalau folder Documents Anda dialihkan ke OneDrive, salin file profil secara manual ke lokasi yang ditunjukkan `$PROFILE`, karena installer memakai `$HOME\Documents`.
-
-### Mengembalikan setelan lama
+<details>
+<summary><b>Mengembalikan setelan lama</b></summary>
+<br>
 
 Hapus file yang terpasang, lalu ganti nama file `.bak_<tanggal>` ke nama aslinya.
 
-## Struktur
+</details>
 
-| File | Dipasang ke |
+<details>
+<summary><b>Kendala umum</b></summary>
+<br>
+
+| Gejala | Solusi |
 | --- | --- |
-| `oh-my-posh/leklonn.omp.json` | `~\oh-my-posh-themes\` |
-| `powershell/leklonn_banner.ps1` | `~\Documents\PowerShell\` |
-| `powershell/PowerShell7_profile.ps1` | `~\Documents\PowerShell\Microsoft.PowerShell_profile.ps1` |
-| `powershell/WindowsPowerShell_profile.ps1` | `~\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1` |
-| `windows-terminal/settings.json` | `LocalState` milik Windows Terminal |
-| `install.ps1` | Menyalin semua file di atas |
+| Ikon tampil sebagai kotak | Pasang font CaskaydiaCove NF, lalu buka ulang terminal |
+| Error `zoxide` atau `Terminal-Icons` saat terminal dibuka | Pasang keduanya. Profil PowerShell 7 memanggilnya |
+| Tema tidak muncul dan folder Documents ada di OneDrive | Salin file profil secara manual ke lokasi yang ditunjukkan `$PROFILE`, karena installer memakai `$HOME\Documents` |
 
-## Perintah tambahan (PowerShell 7)
+</details>
+
+## Perintah tambahan
+
+Tersedia di PowerShell 7, kecuali `banner` yang juga ada di Windows PowerShell 5.1.
 
 | Perintah | Fungsi |
 | --- | --- |
+| `banner` | Menampilkan banner LEKLONN |
 | `ll` | Daftar file, termasuk yang tersembunyi |
-| `touch <file>` | Membuat file kosong (**menimpa** file yang sudah ada) |
 | `mkcd <dir>` | Membuat folder lalu masuk ke dalamnya |
 | `..` / `...` | Naik satu / dua folder |
+| `touch <file>` | Membuat file kosong (**menimpa** file yang sudah ada) |
 | `which <cmd>` | Lokasi sebuah perintah |
 | `grep <pola>` | Menyaring teks dari pipeline |
 | `ports` | Port TCP yang sedang listen |
 | `myip` | IP publik (lewat api.ipify.org) |
 | `reload` | Memuat ulang profil |
 
-## Palet utama
+## Palet
 
-| Warna | Hex |
-| --- | --- |
-| Latar | `#0B1318` |
-| Teks | `#D8EEF3` |
-| Cyan | `#7CC1D1` |
-| Biru baja | `#5C99AD` |
-| Biru es | `#C0E0F0` |
-| Teal | `#8AD6CE` |
-| Merah | `#E28590` |
+<img src="assets/palette.svg" alt="Palet LEKLONN: 0B1318, 3D606E, 5C99AD, 7CC1D1, C0E0F0, D8EEF3, 8AD6CE, E28590" width="100%">
+
+## Struktur
+
+```text
+leklonn-terminal
+├── install.ps1                          Installer dan backup otomatis
+├── oh-my-posh
+│   └── leklonn.omp.json                 Tema prompt
+├── powershell
+│   ├── leklonn_banner.ps1               Banner startup
+│   ├── PowerShell7_profile.ps1          Profil PowerShell 7
+│   └── WindowsPowerShell_profile.ps1    Profil Windows PowerShell 5.1
+├── windows-terminal
+│   └── settings.json                    Color scheme, tema, dan shortcut
+└── assets                               Gambar untuk README
+```
