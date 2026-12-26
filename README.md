@@ -4,15 +4,38 @@
 
 **Tema *dark cyber blue* untuk Windows Terminal, Oh My Posh, dan PowerShell**
 
+![Proyek penggemar, tidak resmi](https://img.shields.io/badge/Proyek_penggemar-tidak_resmi-E28590?style=for-the-badge&labelColor=0B1318)
 ![Windows Terminal](https://img.shields.io/badge/Windows_Terminal-0B1318?style=for-the-badge)
 ![PowerShell 7 dan 5.1](https://img.shields.io/badge/PowerShell-7_%7C_5.1-5C99AD?style=for-the-badge&labelColor=0B1318)
 ![Oh My Posh](https://img.shields.io/badge/Oh_My_Posh-tema-7CC1D1?style=for-the-badge&labelColor=0B1318)
 
 <img src="assets/screenshot.png" alt="Windows Terminal dengan banner startup LEKLONN SYS dan prompt LEKLONN" width="860">
 
-[Fitur](#fitur) · [Pemasangan](#pemasangan) · [Perintah](#perintah-tambahan) · [Palet](#palet) · [Struktur](#struktur)
+[Prolog](#prolog) · [Fitur](#fitur) · [Pemasangan](#pemasangan) · [Perintah](#perintah-tambahan) · [Palet](#palet) · [Struktur](#struktur) · [Kredit](#kredit)
 
 </div>
+
+> [!IMPORTANT]
+> **Ini proyek penggemar, bukan proyek resmi.** Repo ini tidak dibuat, didukung, atau disetujui oleh My Chemical Romance, manajemen, label, maupun promotor konsernya. Situs resminya ada di [leklonn.com](https://www.leklonn.com).
+
+## Prolog
+
+> *« Un nouveau système d'exploitation pour l'apprentissage et la réflexion. »*
+>
+> Sebuah sistem operasi baru untuk belajar dan berpikir.
+> <br><sub>Dari selebaran LEKLONN SYS</sub>
+
+Lyon, Prancis. Dua saudara kembar, Nicolas dan Noé Cerceau, mendirikan Leklonn Systems. Mereka menjanjikan sistem operasi untuk setiap rumah, sekolah, dan laboratorium di dunia.
+
+Perusahaan itu tidak pernah ada. Leklonn adalah perusahaan fiktif dalam **PHANTOM: TERMINAL**, babak Asia dari tur *Long Live The Black Parade* milik **My Chemical Romance**, yang singgah di Asia Tenggara, termasuk Kuala Lumpur dan Jakarta, pada November 2026. Di layar panggung, sistemnya runtuh. Di [leklonn.com](https://www.leklonn.com), satu baris masih terus memuat:
+
+```text
+CHARGEMENT DU TERMINAL . . . .
+```
+
+Proyek ini membayangkan terminal itu akhirnya selesai dimuat, di Windows Anda.
+
+<sub>Baca ceritanya: <a href="https://rri.co.id/bandung/hiburan/2928938/phantom-terminalbabak-akhir-konser-my-chemical-romance-di-jakarta">RRI Bandung</a> · <a href="https://rri.co.id/hiburan/2917828/ada-cerita-tersembunyi-di-konser-mcr-jakarta-inilah-petunjuknya">RRI Jakarta</a></sub>
 
 ## Fitur
 
@@ -114,3 +137,7 @@ leklonn-terminal
 │   └── settings.json                    Color scheme, tema, dan shortcut
 └── assets                               Gambar untuk README
 ```
+
+## Kredit
+
+Nama dan logo LEKLONN SYS, PHANTOM: TERMINAL, serta My Chemical Romance adalah milik pemegang haknya masing-masing. Logo di banner adalah versi teks buatan penggemar. Repo ini tidak menyertakan file gambar atau audio resmi.
