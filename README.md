@@ -2,64 +2,65 @@
 
 # LEKLONN Terminal
 
-**Tema terminal *dark cyber blue* untuk Windows dan Ubuntu**
+**A *dark cyber blue* terminal theme for Windows and Ubuntu**
 
-![Proyek penggemar, tidak resmi](https://img.shields.io/badge/Proyek_penggemar-tidak_resmi-E28590?style=for-the-badge&labelColor=0B1318)
-![Windows: PowerShell 7 dan 5.1](https://img.shields.io/badge/Windows-PowerShell-5C99AD?style=for-the-badge&labelColor=0B1318)
-![Ubuntu: Bash dan Ptyxis](https://img.shields.io/badge/Ubuntu-Bash_%2B_Ptyxis-7CC1D1?style=for-the-badge&labelColor=0B1318)
+![Fan project, unofficial](https://img.shields.io/badge/Fan_project-unofficial-E28590?style=for-the-badge&labelColor=0B1318)
+![Windows: PowerShell 7 and 5.1](https://img.shields.io/badge/Windows-PowerShell-5C99AD?style=for-the-badge&labelColor=0B1318)
+![Ubuntu: Bash and Ptyxis](https://img.shields.io/badge/Ubuntu-Bash_%2B_Ptyxis-7CC1D1?style=for-the-badge&labelColor=0B1318)
+[![License: MIT](https://img.shields.io/badge/License-MIT-8AD6CE?style=for-the-badge&labelColor=0B1318)](LICENSE)
 
-<img src="assets/screenshot.png" alt="Windows Terminal dengan banner startup LEKLONN SYS dan prompt LEKLONN" width="860">
+<img src="assets/screenshot.png" alt="Windows Terminal showing the LEKLONN SYS startup banner and the LEKLONN prompt" width="860">
 
-[Prolog](#prolog) · [Fitur](#fitur) · [Windows](#pemasangan-di-windows) · [Ubuntu](#pemasangan-di-ubuntu) · [Perintah](#perintah-tambahan) · [Palet](#palet) · [Struktur](#struktur) · [Kredit](#kredit)
+[Prologue](#prologue) · [Features](#features) · [Windows](#install-on-windows) · [Ubuntu](#install-on-ubuntu) · [Commands](#extra-commands) · [Palette](#palette) · [Structure](#structure) · [License](#license-and-credits)
 
 </div>
 
 > [!IMPORTANT]
-> **Ini proyek penggemar, bukan proyek resmi.** Repo ini tidak dibuat, didukung, atau disetujui oleh My Chemical Romance, manajemen, label, maupun promotor konsernya. Situs resminya ada di [leklonn.com](https://www.leklonn.com).
+> **This is a fan project, not an official one.** This repo is not made, endorsed, or approved by My Chemical Romance, their management, their label, or their concert promoters. The official site is [leklonn.com](https://www.leklonn.com).
 
-## Prolog
+## Prologue
 
 > *« Un nouveau système d'exploitation pour l'apprentissage et la réflexion. »*
 >
-> Sebuah sistem operasi baru untuk belajar dan berpikir.
-> <br><sub>Dari selebaran LEKLONN SYS</sub>
+> A new operating system for learning and thinking.
+> <br><sub>From the LEKLONN SYS flyer</sub>
 
-Lyon, Prancis. Dua saudara kembar, Nicolas dan Noé Cerceau, mendirikan Leklonn Systems. Mereka menjanjikan sistem operasi untuk setiap rumah, sekolah, dan laboratorium di dunia.
+Lyon, France. Twin brothers Nicolas and Noé Cerceau found Leklonn Systems. They promise an operating system for every home, every school, and every laboratory in the world.
 
-Perusahaan itu tidak pernah ada. Leklonn adalah perusahaan fiktif dalam **PHANTOM: TERMINAL**, babak Asia dari tur *Long Live The Black Parade* milik **My Chemical Romance**, yang singgah di Asia Tenggara, termasuk Kuala Lumpur dan Jakarta, pada November 2026. Di layar panggung, sistemnya runtuh. Di [leklonn.com](https://www.leklonn.com), satu baris masih terus memuat:
+The company never existed. Leklonn is a fictional company from **PHANTOM: TERMINAL**, the Asian chapter of **My Chemical Romance**'s *Long Live The Black Parade* tour, which came through Southeast Asia, including Kuala Lumpur and Jakarta, in November 2026. On the stage screens, its system collapsed. On [leklonn.com](https://www.leklonn.com), one line is still loading:
 
 ```text
 CHARGEMENT DU TERMINAL . . . .
 ```
 
-Proyek ini membayangkan terminal itu akhirnya selesai dimuat, di komputer Anda.
+This project imagines that the terminal finally finished loading, on your computer.
 
-<sub>Baca ceritanya: <a href="https://rri.co.id/bandung/hiburan/2928938/phantom-terminalbabak-akhir-konser-my-chemical-romance-di-jakarta">RRI Bandung</a> · <a href="https://rri.co.id/hiburan/2917828/ada-cerita-tersembunyi-di-konser-mcr-jakarta-inilah-petunjuknya">RRI Jakarta</a></sub>
+<sub>Read the story (in Indonesian): <a href="https://rri.co.id/bandung/hiburan/2928938/phantom-terminalbabak-akhir-konser-my-chemical-romance-di-jakarta">RRI Bandung</a> · <a href="https://rri.co.id/hiburan/2917828/ada-cerita-tersembunyi-di-konser-mcr-jakarta-inilah-petunjuknya">RRI Jakarta</a></sub>
 
-## Fitur
+## Features
 
-<img src="assets/prompt.svg" alt="Ilustrasi prompt LEKLONN: path, status git, kode error, versi Python, durasi perintah, dan jam" width="100%">
+<img src="assets/prompt.svg" alt="Illustration of the LEKLONN prompt: path, git status, error code, Python version, command duration, and clock" width="100%">
 
-<sub>Ilustrasi prompt di dalam repo git. Tampilan aslinya juga memakai ikon Nerd Font.</sub>
+<sub>Illustration of the prompt inside a git repository. The real one also uses Nerd Font icons.</sub>
 
-- **Prompt informatif**: path, branch dan status git, kode error, versi Python/Node/Go, durasi perintah (di atas 500 ms), dan jam.
-- **Banner startup**: logo bergradasi dengan animasi `CHARGEMENT DU TERMINAL . . . .`. Ketik `banner` untuk menampilkannya lagi.
-- **Palet seragam**: warna terminal, tab, dan prompt memakai palet yang sama.
+- **Informative prompt**: path, git branch and status, error code, Python/Node/Go version, command duration (above 500 ms), and a clock.
+- **Startup banner**: a gradient logo with a `CHARGEMENT DU TERMINAL . . . .` animation. Type `banner` to show it again.
+- **One palette everywhere**: the terminal colors, tabs, and prompt all share the same palette.
 
 | | Windows | Ubuntu |
 | --- | --- | --- |
-| Terminal | Windows Terminal | Ptyxis (bawaan Ubuntu 26.04) |
-| Shell | PowerShell 7 dan 5.1 | Bash |
-| Prompt dan banner | Ya | Ya |
-| Saran dari riwayat | Otomatis, terima dengan `→` | Ketik awalan, lalu tekan `↑` |
-| Warna sintaks saat mengetik | Ya | Tidak |
-| Efek CRT scanline | Ya, `Alt+Shift+R` | Tidak |
+| Terminal | Windows Terminal | Ptyxis (default on Ubuntu 26.04) |
+| Shell | PowerShell 7 and 5.1 | Bash |
+| Prompt and banner | Yes | Yes |
+| History suggestions | Automatic, accept with `→` | Type a prefix, then press `↑` |
+| Syntax colors while typing | Yes | No |
+| CRT scanline effect | Yes, `Alt+Shift+R` | No |
 
-## Pemasangan di Windows
+## Install on Windows
 
-**1. Pasang prasyarat**
+**1. Install the prerequisites**
 
-Windows Terminal tersedia di Microsoft Store. Sisanya lewat PowerShell:
+Get Windows Terminal from the Microsoft Store. Install the rest from PowerShell:
 
 ```powershell
 winget install Microsoft.PowerShell
@@ -67,17 +68,17 @@ winget install JanDeDobbeleer.OhMyPosh
 winget install ajeetdsouza.zoxide
 ```
 
-Buka terminal baru dengan **PowerShell 7**, lalu:
+Open a new terminal with **PowerShell 7**, then run:
 
 ```powershell
 Install-Module Terminal-Icons -Scope CurrentUser
 oh-my-posh font install CascadiaCode
 ```
 
-**2. Pasang LEKLONN**
+**2. Install LEKLONN**
 
 > [!WARNING]
-> Installer **mengganti seluruh** profil PowerShell dan `settings.json` Windows Terminal, bukan menggabungkannya. File lama dicadangkan di folder yang sama dengan akhiran `.bak_<tanggal>`.
+> The installer **replaces** your PowerShell profiles and Windows Terminal `settings.json` entirely. It does not merge them. The old files are backed up in the same folder with a `.bak_<date>` suffix.
 
 ```powershell
 git clone https://github.com/rszuniversity/leklonn-terminal.git
@@ -85,33 +86,33 @@ cd leklonn-terminal
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
 
-**3. Buka ulang Windows Terminal**
+**3. Restart Windows Terminal**
 
 <details>
-<summary><b>Mengembalikan setelan lama</b></summary>
+<summary><b>Restoring your old settings</b></summary>
 <br>
 
-Hapus file yang terpasang, lalu ganti nama file `.bak_<tanggal>` ke nama aslinya.
+Delete the installed files, then rename the `.bak_<date>` files back to their original names.
 
 </details>
 
 <details>
-<summary><b>Kendala umum</b></summary>
+<summary><b>Troubleshooting</b></summary>
 <br>
 
-| Gejala | Solusi |
+| Symptom | Fix |
 | --- | --- |
-| Ikon tampil sebagai kotak | Pasang font CaskaydiaCove NF, lalu buka ulang terminal |
-| Error `zoxide` atau `Terminal-Icons` saat terminal dibuka | Pasang keduanya. Profil PowerShell 7 memanggilnya |
-| Tema tidak muncul dan folder Documents ada di OneDrive | Salin file profil secara manual ke lokasi yang ditunjukkan `$PROFILE`, karena installer memakai `$HOME\Documents` |
+| Icons show up as boxes | Install the CaskaydiaCove NF font, then restart the terminal |
+| `zoxide` or `Terminal-Icons` errors at startup | Install both. The PowerShell 7 profile loads them |
+| The theme doesn't show up and your Documents folder is in OneDrive | Copy the profile files manually to the path shown by `$PROFILE`, because the installer uses `$HOME\Documents` |
 
 </details>
 
-## Pemasangan di Ubuntu
+## Install on Ubuntu
 
-Dibuat untuk Ubuntu 26.04 dengan Bash dan Ptyxis.
+Built for Ubuntu 26.04 with Bash and Ptyxis.
 
-**1. Pasang prasyarat**
+**1. Install the prerequisites**
 
 ```bash
 sudo apt install git curl unzip fontconfig zoxide
@@ -120,7 +121,7 @@ export PATH="$HOME/.local/bin:$HOME/bin:$PATH"
 oh-my-posh font install CascadiaCode
 ```
 
-**2. Pasang LEKLONN**
+**2. Install LEKLONN**
 
 ```bash
 git clone https://github.com/rszuniversity/leklonn-terminal.git
@@ -128,78 +129,81 @@ cd leklonn-terminal
 ./ubuntu/install.sh
 ```
 
-**3. Buka jendela terminal baru**
+**3. Open a new terminal window**
 
 > [!NOTE]
-> Installer hanya **menambahkan satu blok** di akhir `~/.bashrc` (file lama dicadangkan sebagai `.bashrc.bak_<tanggal>`). Di profil bawaan Ptyxis, yang diubah adalah palet, transparansi, font, dan lebar jendela.
+> The installer only **appends one block** to the end of `~/.bashrc` (the old file is backed up as `.bashrc.bak_<date>`). In Ptyxis, it changes the palette and opacity of your default profile, plus the font and default window width.
 
 <details>
-<summary><b>Menghapus LEKLONN</b></summary>
+<summary><b>Uninstalling LEKLONN</b></summary>
 <br>
 
 ```bash
 ./ubuntu/install.sh --uninstall
 ```
 
-Perintah ini menghapus blok di `~/.bashrc` dan mengembalikan setelan Ptyxis sebelumnya.
+This removes the block from `~/.bashrc` and restores your previous Ptyxis settings.
 
 </details>
 
 <details>
-<summary><b>Kendala umum</b></summary>
+<summary><b>Troubleshooting</b></summary>
 <br>
 
-| Gejala | Solusi |
+| Symptom | Fix |
 | --- | --- |
-| Logo tampil versi kecil | Lebarkan jendela sampai minimal 91 kolom, lalu ketik `banner` |
-| Ikon tampil sebagai kotak | Pasang fontnya (langkah 1), jalankan installer lagi, lalu buka jendela baru |
-| Muncul "Profil Ptyxis belum ada" | Buka Ptyxis sekali, lalu jalankan installer lagi |
-| Tidak ingin banner setiap kali membuka terminal | Tambahkan `export LEKLONN_NO_BANNER=1` di `~/.bashrc`, sebelum blok `leklonn` |
+| The small version of the logo appears | Widen the window to at least 91 columns, then type `banner` |
+| Icons show up as boxes | Install the font (step 1), run the installer again, then open a new window |
+| The installer says `Profil Ptyxis belum ada` (no Ptyxis profile yet) | Open Ptyxis once, then run the installer again |
+| You don't want the banner every time a terminal opens | Add `export LEKLONN_NO_BANNER=1` to `~/.bashrc`, before the `leklonn` block |
 
 </details>
 
-## Perintah tambahan
+## Extra commands
 
-| Perintah | Fungsi | Windows | Ubuntu |
+| Command | What it does | Windows | Ubuntu |
 | --- | --- | :---: | :---: |
-| `banner` | Menampilkan banner LEKLONN | ✓ | ✓ |
-| `mkcd <dir>` | Membuat folder lalu masuk ke dalamnya | ✓ | ✓ |
-| `..` / `...` | Naik satu / dua folder | ✓ | ✓ |
-| `ports` | Port TCP yang sedang listen | ✓ | ✓ |
-| `myip` | IP publik (lewat api.ipify.org) | ✓ | ✓ |
-| `reload` | Memuat ulang profil | ✓ | ✓ |
-| `ll` | Daftar file, termasuk yang tersembunyi | ✓ | bawaan |
-| `which <cmd>` | Lokasi sebuah perintah | ✓ | bawaan |
-| `grep <pola>` | Menyaring teks dari pipeline | ✓ | bawaan |
-| `touch <file>` | Membuat file kosong. Di Windows, **menimpa** file yang sudah ada | ✓ | bawaan |
+| `banner` | Show the LEKLONN banner | ✓ | ✓ |
+| `mkcd <dir>` | Create a folder and enter it | ✓ | ✓ |
+| `..` / `...` | Go up one / two folders | ✓ | ✓ |
+| `ports` | List listening TCP ports | ✓ | ✓ |
+| `myip` | Public IP address (via api.ipify.org) | ✓ | ✓ |
+| `reload` | Reload the profile | ✓ | ✓ |
+| `ll` | List files, including hidden ones | ✓ | built in |
+| `which <cmd>` | Locate a command | ✓ | built in |
+| `grep <pattern>` | Filter text from the pipeline | ✓ | built in |
+| `touch <file>` | Create an empty file. On Windows, it **overwrites** an existing file | ✓ | built in |
 
-<sub>Di Windows, perintah ini tersedia di PowerShell 7. PowerShell 5.1 hanya memiliki `banner`.</sub>
+<sub>On Windows, these commands are available in PowerShell 7. PowerShell 5.1 only has `banner`.</sub>
 
-## Palet
+## Palette
 
-<img src="assets/palette.svg" alt="Palet LEKLONN: 0B1318, 3D606E, 5C99AD, 7CC1D1, C0E0F0, D8EEF3, 8AD6CE, E28590" width="100%">
+<img src="assets/palette.svg" alt="LEKLONN palette: 0B1318, 3D606E, 5C99AD, 7CC1D1, C0E0F0, D8EEF3, 8AD6CE, E28590" width="100%">
 
-## Struktur
+## Structure
 
 ```text
 leklonn-terminal
-├── install.ps1                          Installer Windows
+├── install.ps1                          Windows installer
 ├── oh-my-posh
-│   └── leklonn.omp.json                 Tema prompt (Windows dan Ubuntu)
+│   └── leklonn.omp.json                 Prompt theme (Windows and Ubuntu)
 ├── powershell
-│   ├── leklonn_banner.ps1               Banner startup
-│   ├── PowerShell7_profile.ps1          Profil PowerShell 7
-│   └── WindowsPowerShell_profile.ps1    Profil Windows PowerShell 5.1
+│   ├── leklonn_banner.ps1               Startup banner
+│   ├── PowerShell7_profile.ps1          PowerShell 7 profile
+│   └── WindowsPowerShell_profile.ps1    Windows PowerShell 5.1 profile
 ├── windows-terminal
-│   └── settings.json                    Color scheme, tema, dan shortcut
+│   └── settings.json                    Color scheme, theme, and shortcuts
 ├── ubuntu
-│   ├── install.sh                       Installer dan uninstaller Ubuntu
-│   ├── leklonn.sh                       Setelan Bash
-│   ├── leklonn_banner.sh                Banner startup
-│   └── leklonn.palette                  Palet warna Ptyxis
-└── assets                               Gambar untuk README
+│   ├── install.sh                       Ubuntu installer and uninstaller
+│   ├── leklonn.sh                       Bash settings
+│   ├── leklonn_banner.sh                Startup banner
+│   └── leklonn.palette                  Ptyxis color palette
+├── assets                               Images for this README
+└── LICENSE                              MIT license for the code
 ```
 
-## Kredit
+## License and credits
 
-Nama dan logo LEKLONN SYS, PHANTOM: TERMINAL, serta My Chemical Romance adalah milik pemegang haknya masing-masing. Logo di banner adalah versi teks buatan penggemar. Repo ini tidak menyertakan file gambar atau audio resmi.
+The code in this repo is released under the [MIT License](LICENSE).
+
+The license does not cover the LEKLONN SYS name and logo, PHANTOM: TERMINAL, or My Chemical Romance, which belong to their respective owners. The logo in the banner is a fan-made text rendition. This repo does not include any official image or audio files.

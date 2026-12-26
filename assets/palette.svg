@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 130" role="img" aria-label="Palet warna LEKLONN">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 130" role="img" aria-label="LEKLONN color palette">
   <g font-family="Cascadia Code, Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="14" text-anchor="middle">
-    <rect x="4" y="4" width="112" height="122" rx="10" fill="#0B1318" stroke="#3D606E"/><text x="60" y="92" fill="#D8EEF3" font-weight="bold">Latar</text><text x="60" y="112" fill="#D8EEF3">#0B1318</text>
+    <rect x="4" y="4" width="112" height="122" rx="10" fill="#0B1318" stroke="#3D606E"/><text x="60" y="92" fill="#D8EEF3" font-weight="bold">Base</text><text x="60" y="112" fill="#D8EEF3">#0B1318</text>
     <rect x="124" y="4" width="112" height="122" rx="10" fill="#3D606E" stroke="#3D606E"/><text x="180" y="92" fill="#D8EEF3" font-weight="bold">Slate</text><text x="180" y="112" fill="#D8EEF3">#3D606E</text>
-    <rect x="244" y="4" width="112" height="122" rx="10" fill="#5C99AD" stroke="#3D606E"/><text x="300" y="92" fill="#0B1318" font-weight="bold">Baja</text><text x="300" y="112" fill="#0B1318">#5C99AD</text>
+    <rect x="244" y="4" width="112" height="122" rx="10" fill="#5C99AD" stroke="#3D606E"/><text x="300" y="92" fill="#0B1318" font-weight="bold">Steel</text><text x="300" y="112" fill="#0B1318">#5C99AD</text>
     <rect x="364" y="4" width="112" height="122" rx="10" fill="#7CC1D1" stroke="#3D606E"/><text x="420" y="92" fill="#0B1318" font-weight="bold">Cyan</text><text x="420" y="112" fill="#0B1318">#7CC1D1</text>
-    <rect x="484" y="4" width="112" height="122" rx="10" fill="#C0E0F0" stroke="#3D606E"/><text x="540" y="92" fill="#0B1318" font-weight="bold">Es</text><text x="540" y="112" fill="#0B1318">#C0E0F0</text>
-    <rect x="604" y="4" width="112" height="122" rx="10" fill="#D8EEF3" stroke="#3D606E"/><text x="660" y="92" fill="#0B1318" font-weight="bold">Teks</text><text x="660" y="112" fill="#0B1318">#D8EEF3</text>
+    <rect x="484" y="4" width="112" height="122" rx="10" fill="#C0E0F0" stroke="#3D606E"/><text x="540" y="92" fill="#0B1318" font-weight="bold">Ice</text><text x="540" y="112" fill="#0B1318">#C0E0F0</text>
+    <rect x="604" y="4" width="112" height="122" rx="10" fill="#D8EEF3" stroke="#3D606E"/><text x="660" y="92" fill="#0B1318" font-weight="bold">Text</text><text x="660" y="112" fill="#0B1318">#D8EEF3</text>
     <rect x="724" y="4" width="112" height="122" rx="10" fill="#8AD6CE" stroke="#3D606E"/><text x="780" y="92" fill="#0B1318" font-weight="bold">Teal</text><text x="780" y="112" fill="#0B1318">#8AD6CE</text>
-    <rect x="844" y="4" width="112" height="122" rx="10" fill="#E28590" stroke="#3D606E"/><text x="900" y="92" fill="#0B1318" font-weight="bold">Merah</text><text x="900" y="112" fill="#0B1318">#E28590</text>
+    <rect x="844" y="4" width="112" height="122" rx="10" fill="#E28590" stroke="#3D606E"/><text x="900" y="92" fill="#0B1318" font-weight="bold">Red</text><text x="900" y="112" fill="#0B1318">#E28590</text>
   </g>
 </svg>
